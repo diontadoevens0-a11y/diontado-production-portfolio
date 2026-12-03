@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /espace-client
+
+Sitemap: https://diontadoevens0-a11y.github.io/diontado-production-portfolio/sitemap.xml
