@@ -26,7 +26,7 @@
     property="og:description"
     content="Studio photo &amp; réalisation vidéo à Dakar, Sénégal : portraits studio dès 6 000 FCFA, événementiel dès 50 000 FCFA, mariage dès 90 000 FCFA et soutenance."
   />
-  <meta property="og:image" content="https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/cover.jpg" />
+  <meta property="og:image" content="https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/443A0499.jpg" />
   <meta property="og:image:alt" content="DIONTADO PRODUCTION — Photographe à Dakar et vidéaste au Sénégal" />
   <meta property="og:url" content="https://diontadoevens0-a11y.github.io/diontado-production-portfolio/" />
 
@@ -36,7 +36,7 @@
     name="twitter:description"
     content="DIONTADO PRODUCTION — Studio photo, direction artistique, portraits, événementiel, mariage, soutenance et vidéo à Dakar, Sénégal."
   />
-  <meta name="twitter:image" content="https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/cover.jpg" />
+  <meta name="twitter:image" content="https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/443A0499.jpg" />
 
   <link rel="icon" type="image/png" href="./images/logo-icone-fond-brun.png" />
   <link rel="apple-touch-icon" href="./images/logo-icone-fond-brun.png" />
@@ -55,7 +55,7 @@
       "name": "DIONTADO PRODUCTION",
       "alternateName": "Diontado Photography",
       "description": "Studio photographique et production audiovisuelle à Dakar, Sénégal : portraits studio, direction artistique, mariage, événementiel, soutenance et films institutionnels.",
-      "image": "https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/cover.jpg",
+      "image": "https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/443A0499.jpg",
       "logo": "https://diontadoevens0-a11y.github.io/diontado-production-portfolio/images/logo-icone-fond-brun.png",
       "url": "https://diontadoevens0-a11y.github.io/diontado-production-portfolio/",
       "telephone": "+221764812391",
@@ -1989,15 +1989,20 @@
       JOURS_FERMES_HEBDO: [],
 
       /* 6. Catégories du portfolio avec leur liste de photos (images dans ./images/)
-            Toute catégorie ayant photos: [] est automatiquement masquée. */
+            Toute catégorie ayant moins de 3 photos est automatiquement masquée. */
       CATEGORIES: [
         {
           slug: 'mariage',
-          label: 'Mariage',
+          label: 'Mariage et couple',
           description: 'Des préparatifs aux célébrations : cérémonies traditionnelles, prewedding et grands jours à Dakar.',
           prestationOption: 'Mariage & Cérémonie (Photo / Vidéo)',
           photos: [
-            { file: 'mariage-01.jpg', title: 'Mariage & Prewedding — Série 01', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 01' }
+            { file: 'images/443A0499.jpg', title: 'Mariage et couple — 01', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/443A0883.JPG', title: 'Mariage et couple — 02', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/443A6727.jpg', title: 'Mariage et couple — 03', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/443A7315%20copie.JPG', title: 'Mariage et couple — 04', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/443A6488%20copie.jpg', title: 'Mariage et couple — 05', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 05' },
+            { file: 'images/443A0921.JPG', title: 'Mariage et couple — 06', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION, série 06' }
           ]
         },
         {
@@ -2006,36 +2011,9 @@
           description: 'Votre soutenance de mémoire ou de thèse à Dakar : passage devant le jury, portraits en toge et fierté partagée.',
           prestationOption: 'Soutenance & Remise de diplôme',
           photos: [
-            // Ajoutez vos photos de soutenance dans ./images/ puis décommentez ci-dessous :
-            // { file: 'soutenance-01.jpg', title: 'Soutenance — Série 01', alt: 'Photographe de soutenance Dakar — DIONTADO PRODUCTION' }
-          ]
-        },
-        {
-          slug: 'portrait',
-          label: 'Portrait',
-          description: 'Portraits éditoriaux et artistiques révélant la personnalité, le regard et la lumière naturelle.',
-          prestationOption: 'Photographie — Portrait & Studio',
-          photos: [
-            { file: 'portrait-01.jpg', title: 'Portrait — Série 01', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 01' },
-            { file: 'portrait-02.jpg', title: 'Portrait — Série 02', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 02' },
-            { file: 'portrait-03.jpg', title: 'Portrait — Série 03', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 03' },
-            { file: 'portrait-04.jpg', title: 'Portrait — Série 04', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 04' },
-            { file: 'portrait-05.jpg', title: 'Portrait — Série 05', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 05' },
-            { file: 'portrait-06.jpg', title: 'Portrait — Série 06', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 06' }
-          ]
-        },
-        {
-          slug: 'culture',
-          label: 'Culture',
-          description: 'Reportages culturels, traditions sénégalaises, élégance patrimoniale et récits authentiques.',
-          prestationOption: 'Reportage Culturel & Documentaire',
-          photos: [
-            { file: 'culture-01.jpg', title: 'Culture — Série 01', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 01' },
-            { file: 'culture-02.jpg', title: 'Culture — Série 02', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 02' },
-            { file: 'culture-03.jpg', title: 'Culture — Série 03', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 03' },
-            { file: 'culture-04.jpg', title: 'Culture — Série 04', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 04' },
-            { file: 'culture-05.jpg', title: 'Culture — Série 05', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 05' },
-            { file: 'culture-06.jpg', title: 'Culture — Série 06', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 06' }
+            { file: 'images/IMG_9640%20copie.JPG', title: 'Soutenance — 01', alt: 'Photographe de soutenance Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/IMG_9706%20copie.JPG', title: 'Soutenance — 02', alt: 'Photographe de soutenance Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/IMG_9708%20copie.JPG', title: 'Soutenance — 03', alt: 'Photographe de soutenance Dakar — DIONTADO PRODUCTION, série 03' }
           ]
         },
         {
@@ -2044,11 +2022,44 @@
           description: 'Direction artistique en studio à Dakar : éclairage maîtrisé, portraits de marque et esthétique soignée.',
           prestationOption: 'Shooting Studio',
           photos: [
-            { file: 'publicite-01.jpg', title: 'Studio — Série 01', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 01' },
-            { file: 'publicite-02.jpg', title: 'Studio — Série 02', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 02' },
-            { file: 'publicite-03.jpg', title: 'Studio — Série 03', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 03' },
-            { file: 'publicite-04.jpg', title: 'Studio — Série 04', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 04' },
-            { file: 'publicite-05.jpg', title: 'Studio — Série 05', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 05' }
+            { file: 'images/0335.jpg', title: 'Studio — 01', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/0345.jpg', title: 'Studio — 02', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/0395.jpg', title: 'Studio — 03', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/443A6363%20copie.jpg', title: 'Studio — 04', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/1C1A1473.jpg', title: 'Studio — 05', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 05' },
+            { file: 'images/img2.jpg', title: 'Studio — 06', alt: 'Photographie studio à Dakar — DIONTADO PRODUCTION, série 06' }
+          ]
+        },
+        {
+          slug: 'portrait',
+          label: 'Portrait',
+          description: 'Portraits éditoriaux et artistiques révélant la personnalité, le regard et la lumière naturelle.',
+          prestationOption: 'Photographie — Portrait & Studio',
+          photos: [
+            { file: 'images/0398.jpg', title: 'Portrait — 01', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/IMG_4499.jpg', title: 'Portrait — 02', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/IMG_6793.JPG', title: 'Portrait — 03', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/IMG_4937%20copie.jpg', title: 'Portrait — 04', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/1C1A6264%20copie.jpg', title: 'Portrait — 05', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 05' },
+            { file: 'images/443A1487%20copie.JPG', title: 'Portrait — 06', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 06' },
+            { file: 'images/443A1492%20copie.JPG', title: 'Portrait — 07', alt: 'Photographe à Dakar Portrait — DIONTADO PRODUCTION, série 07' }
+          ]
+        },
+        {
+          slug: 'culture',
+          label: 'Culture',
+          description: 'Reportages culturels, traditions sénégalaises, élégance patrimoniale et récits authentiques.',
+          prestationOption: 'Reportage Culturel & Documentaire',
+          photos: [
+            { file: 'images/IMG_7332.jpg', title: 'Culture — 01', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/443A7992%20copie.JPG', title: 'Culture — 02', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/443A7999%20copie.JPG', title: 'Culture — 03', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/443A8028%20copie.JPG', title: 'Culture — 04', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/443A8037%20copie.JPG', title: 'Culture — 05', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 05' },
+            { file: 'images/443A8065%20copie.JPG', title: 'Culture — 06', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 06' },
+            { file: 'images/443A9901%20copie.jpg', title: 'Culture — 07', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 07' },
+            { file: 'images/443A6854%20copie.jpg', title: 'Culture — 08', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 08' },
+            { file: 'images/img1.jpg', title: 'Culture — 09', alt: 'Photographie culturelle à Dakar — DIONTADO PRODUCTION, série 09' }
           ]
         },
         {
@@ -2057,7 +2068,29 @@
           description: 'Séances en lumière naturelle à travers Dakar, le littoral atlantique et le Sénégal.',
           prestationOption: 'Photographie — Portrait & Studio',
           photos: [
-            { file: 'publicite-06.jpg', title: 'Extérieur — Série 01', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 01' }
+            { file: 'images/_MG_1011.jpg', title: 'Extérieur — 01', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/_MG_1079.jpg', title: 'Extérieur — 02', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/443A0823%20copie.jpg', title: 'Extérieur — 03', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/443A1293%20copie.jpg', title: 'Extérieur — 04', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/IMG_9700.jpg', title: 'Extérieur — 05', alt: 'Photographie en extérieur à Dakar — DIONTADO PRODUCTION, série 05' }
+          ]
+        },
+        {
+          slug: 'dakar',
+          label: 'Dakar (lieux)',
+          description: 'Visages urbains, architecture côtière et lieux emblématiques de Dakar photographiés sur le vif.',
+          prestationOption: 'Reportage Culturel & Documentaire',
+          photos: [
+            { file: 'images/IMG_5442.JPG', title: 'Dakar (lieux) — 01', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 01' },
+            { file: 'images/IMG_5443.JPG', title: 'Dakar (lieux) — 02', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 02' },
+            { file: 'images/IMG_5451.JPG', title: 'Dakar (lieux) — 03', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 03' },
+            { file: 'images/IMG_5454.JPG', title: 'Dakar (lieux) — 04', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 04' },
+            { file: 'images/IMG_5457.JPG', title: 'Dakar (lieux) — 05', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 05' },
+            { file: 'images/IMG_5460.JPG', title: 'Dakar (lieux) — 06', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 06' },
+            { file: 'images/IMG_5470.JPG', title: 'Dakar (lieux) — 07', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 07' },
+            { file: 'images/IMG_5473.JPG', title: 'Dakar (lieux) — 08', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 08' },
+            { file: 'images/IMG_5475.JPG', title: 'Dakar (lieux) — 09', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 09' },
+            { file: 'images/IMG_5478.JPG', title: 'Dakar (lieux) — 10', alt: 'Lieux de Dakar — DIONTADO PRODUCTION, série 10' }
           ]
         }
       ],
@@ -2103,23 +2136,24 @@
       ],
       ABOUT_VIDEO_ID: '',
       ABOUT_PHOTO: {
-        file: 'amadou-sy.jpg',
+        file: 'images/0398.jpg',
         alt: 'Amadou Sy — Fondateur de Diontado Photography et DIONTADO PRODUCTION à Dakar'
       },
       HERO_SLIDES: [
-        { file: 'cover.jpg', alt: 'Couverture DIONTADO PRODUCTION — Photographe à Dakar et vidéaste au Sénégal' },
-        { file: 'mariage-01.jpg', alt: 'Photographe de mariage Dakar — DIONTADO PRODUCTION' },
-        { file: 'portrait-01.jpg', alt: 'Portrait éditorial à Dakar — DIONTADO PRODUCTION' },
-        { file: 'culture-01.jpg', alt: 'Reportage culturel au Sénégal — DIONTADO PRODUCTION' },
-        { file: 'publicite-01.jpg', alt: 'Direction artistique studio à Dakar — DIONTADO PRODUCTION' },
-        { file: 'publicite-06.jpg', alt: 'Séance photo en extérieur à Dakar — DIONTADO PRODUCTION' }
+        { file: 'images/443A0499.jpg', alt: 'DIONTADO PRODUCTION — Photographie de mariage à Dakar' },
+        { file: 'images/0345.jpg', alt: 'DIONTADO PRODUCTION — Direction artistique studio à Dakar' },
+        { file: 'images/IMG_7332.jpg', alt: 'DIONTADO PRODUCTION — Reportage culturel au Sénégal' },
+        { file: 'images/443A6363%20copie.jpg', alt: 'DIONTADO PRODUCTION — Portrait beauté en studio à Dakar' },
+        { file: 'images/443A1293%20copie.jpg', alt: 'DIONTADO PRODUCTION — Séance photo en extérieur à Dakar' },
+        { file: 'images/img1.jpg', alt: 'DIONTADO PRODUCTION — Photographie culturelle au Sénégal' },
+        { file: 'images/1C1A6264%20copie.jpg', alt: 'DIONTADO PRODUCTION — Portrait éditorial à Dakar' }
       ],
       VIDEO_ITEMS: [
         {
           id: 'vid-showreel',
           sourceType: 'youtube',
           youtubeId: 'VDhh9Q0c_MI',
-          posterAsset: 'cover.jpg',
+          posterAsset: 'images/443A0499.jpg',
           category: 'Films institutionnels',
           title: 'Showreel Officiel — DIONTADO PRODUCTION',
           desc: 'Sélection cinématographique de nos réalisations vidéo, événements et portraits en mouvement au Sénégal.',
@@ -2199,7 +2233,7 @@
 
   <!-- Fond sombre flouté partagé -->
   <div class="ambient-bg-layer" aria-hidden="true">
-    <img id="ambientBgImg" src="./images/cover.jpg" alt="" loading="lazy" />
+    <img id="ambientBgImg" src="./images/443A0499.jpg" alt="" width="1600" height="1000" loading="lazy" />
   </div>
   <div class="ambient-bg-scrim" aria-hidden="true"></div>
 
@@ -2318,7 +2352,7 @@
     <section class="view-panel" id="portfolio" aria-labelledby="portfolioHeading">
       <div class="portfolio-hero-band">
         <div class="portfolio-hero-bg" aria-hidden="true">
-          <img id="portfolioBannerImg" src="./images/mariage-01.jpg" alt="" loading="lazy" />
+          <img id="portfolioBannerImg" src="./images/443A0499.jpg" alt="" width="1600" height="1000" loading="lazy" />
         </div>
         <div class="portfolio-hero-scrim" aria-hidden="true"></div>
 
@@ -2381,7 +2415,7 @@
               <div class="about-photo-frame">
                 <img
                   id="aboutPhotoImg"
-                  src="./images/amadou-sy.jpg"
+                  src="./images/0398.jpg"
                   alt="Amadou Sy — Fondateur de Diontado Photography et DIONTADO PRODUCTION"
                   width="640"
                   height="800"
@@ -2726,20 +2760,20 @@
       var DATES_INDISPONIBLES = Array.isArray(DATA.DATES_INDISPONIBLES) ? DATA.DATES_INDISPONIBLES : [];
       var JOURS_FERMES = Array.isArray(DATA.JOURS_FERMES_HEBDO) ? DATA.JOURS_FERMES_HEBDO : [];
       var CATEGORIES = Array.isArray(DATA.CATEGORIES) ? DATA.CATEGORIES : [];
+      var MIN_CAT_PHOTOS = 3;
       var GALLERY_PHOTOS = [];
       CATEGORIES.forEach(function (cat) {
-        if (cat && Array.isArray(cat.photos)) {
-          cat.photos.forEach(function (ph) {
-            if (ph && ph.file) {
-              GALLERY_PHOTOS.push({
-                file: ph.file,
-                category: cat.slug,
-                title: ph.title || cat.label,
-                alt: ph.alt || ph.title || (cat.label + ' — DIONTADO PRODUCTION')
-              });
-            }
+        if (!cat || !Array.isArray(cat.photos)) return;
+        var valid = cat.photos.filter(function (ph) { return ph && ph.file; });
+        if (valid.length < MIN_CAT_PHOTOS) return;
+        valid.forEach(function (ph) {
+          GALLERY_PHOTOS.push({
+            file: ph.file,
+            category: cat.slug,
+            title: ph.title || cat.label,
+            alt: ph.alt || ph.title || (cat.label + ' — DIONTADO PRODUCTION')
           });
-        }
+        });
       });
       if (GALLERY_PHOTOS.length === 0 && Array.isArray(DATA.GALLERY_PHOTOS)) {
         GALLERY_PHOTOS = DATA.GALLERY_PHOTOS;
@@ -2754,7 +2788,10 @@
         if (!file) return '';
         if (/^(https?:\/\/|data:|blob:|\/)/i.test(file)) return file;
         var clean = String(file).replace(/^\.?\//, '').replace(/^images\//i, '');
-        return MEDIA_BASE + '/' + clean.split('/').map(encodeURIComponent).join('/');
+        return MEDIA_BASE + '/' + clean.split('/').map(function (seg) {
+          try { seg = decodeURIComponent(seg); } catch (e) {}
+          return encodeURIComponent(seg);
+        }).join('/');
       }
 
       function escapeHTML(str) {
@@ -2784,6 +2821,21 @@
         if (!imgEl || imgEl.dataset.fallbackBound) return;
         imgEl.dataset.fallbackBound = '1';
         imgEl.addEventListener('error', function () {
+          var currentSrc = imgEl.getAttribute('src') || '';
+          if (!imgEl.dataset.originalSrc && currentSrc) {
+            imgEl.dataset.originalSrc = currentSrc;
+          }
+          if (imgEl.dataset.rawFallbackTried !== '1') {
+            var match = currentSrc.match(/(?:^|^\.\/)images\/(.+)$/i);
+            if (match && match[1]) {
+              imgEl.dataset.rawFallbackTried = '1';
+              imgEl.setAttribute(
+                'src',
+                'https://raw.githubusercontent.com/diontadoevens0-a11y/diontado-production-portfolio/main/images/' + match[1]
+              );
+              return;
+            }
+          }
           if (imgEl.dataset.fallbackApplied) return;
           imgEl.dataset.fallbackApplied = '1';
           imgEl.style.display = 'none';
@@ -2792,7 +2844,7 @@
           var box = document.createElement('div');
           box.className = 'img-placeholder-box';
           box.setAttribute('aria-label', label || imgEl.alt || 'Espace réservé photo');
-          var rawSrc = imgEl.getAttribute('src') || '';
+          var rawSrc = imgEl.dataset.originalSrc || currentSrc;
           box.innerHTML =
             '<span class="img-placeholder-mark" aria-hidden="true">DP</span>' +
             '<span class="img-placeholder-title">' + escapeHTML(label || imgEl.alt || 'Espace réservé photo') + '</span>' +
@@ -2808,7 +2860,7 @@
 
       var ambientBgImg = document.getElementById('ambientBgImg');
       if (ambientBgImg) {
-        ambientBgImg.src = assetUrl('cover.jpg');
+        ambientBgImg.src = assetUrl('images/443A0499.jpg');
         ambientBgImg.addEventListener('error', function () { ambientBgImg.style.display = 'none'; });
       }
 
@@ -2998,7 +3050,7 @@
          ==================================================================== */
       var HERO_SLIDES = Array.isArray(DATA.HERO_SLIDES) && DATA.HERO_SLIDES.length > 0
         ? DATA.HERO_SLIDES
-        : [{ file: 'cover.jpg', alt: 'DIONTADO PRODUCTION — Photographe à Dakar' }];
+        : [{ file: 'images/443A0499.jpg', alt: 'DIONTADO PRODUCTION — Photographe à Dakar' }];
       var heroStage = document.getElementById('heroStage');
       var heroScreen = document.getElementById('heroScreen');
       var heroIndicators = document.getElementById('heroIndicators');
@@ -3100,11 +3152,11 @@
       var vidPlaying = false;
 
       function resolveVideoPoster(vid) {
-        if (!vid) return assetUrl('cover.jpg');
+        if (!vid) return assetUrl('images/443A0499.jpg');
         if (vid.posterAsset) return assetUrl(vid.posterAsset);
         if (vid.posterUrl) return vid.posterUrl;
         if (vid.youtubeId) return 'https://i.ytimg.com/vi/' + encodeURIComponent(vid.youtubeId) + '/hqdefault.jpg';
-        return assetUrl('cover.jpg');
+        return assetUrl('images/443A0499.jpg');
       }
 
       function renderVideoStage() {
@@ -3148,7 +3200,7 @@
           card.className = 'video-card';
           card.innerHTML =
             '<div class="video-card-thumb">' +
-              '<img src="' + escapeHTML(resolveVideoPoster(vid)) + '" alt="' + escapeHTML(vid.title) + '" loading="lazy" />' +
+              '<img src="' + escapeHTML(resolveVideoPoster(vid)) + '" alt="' + escapeHTML(vid.title) + '" width="640" height="360" loading="lazy" />' +
               '<span class="video-card-thumb-play" aria-hidden="true"><span>&#9654;</span></span>' +
             '</div>' +
             '<div style="padding: 18px;">' +
@@ -3181,12 +3233,13 @@
       var activePortfolioCat = 'all';
 
       if (portfolioBannerImg) {
-        portfolioBannerImg.src = assetUrl(GALLERY_PHOTOS[0] ? GALLERY_PHOTOS[0].file : 'cover.jpg');
+        portfolioBannerImg.src = assetUrl(GALLERY_PHOTOS[0] ? GALLERY_PHOTOS[0].file : 'images/443A0499.jpg');
         portfolioBannerImg.addEventListener('error', function () { portfolioBannerImg.style.display = 'none'; });
       }
 
       var nonEmptyCats = CATEGORIES.filter(function (cat) {
-        return GALLERY_PHOTOS.some(function (p) { return p.category === cat.slug; });
+        var cnt = GALLERY_PHOTOS.filter(function (p) { return p.category === cat.slug; }).length;
+        return cnt >= MIN_CAT_PHOTOS;
       });
 
       function getCategoryLabel(slug) {
@@ -3211,7 +3264,7 @@
         }
         nonEmptyCats.forEach(function (cat) {
           var count = GALLERY_PHOTOS.filter(function (p) { return p.category === cat.slug; }).length;
-          if (count > 0) {
+          if (count >= MIN_CAT_PHOTOS) {
             filterEntries.push({
               slug: cat.slug,
               label: cat.label,
@@ -3277,7 +3330,7 @@
           img.alt = photo.alt || photo.title;
           img.width = 900;
           img.height = 1200;
-          img.loading = idx < 3 ? 'eager' : 'lazy';
+          img.loading = 'lazy';
           img.decoding = 'async';
           applyPlaceholderFallback(img, photo.title);
 
@@ -3888,6 +3941,8 @@
             var img = document.createElement('img');
             img.src = assetUrl(ph.file || ph.src);
             img.alt = ph.alt || ph.title || 'Photographie client DIONTADO PRODUCTION';
+            img.width = 900;
+            img.height = 1200;
             img.loading = 'lazy';
             img.style.width = '100%';
             applyPlaceholderFallback(img, ph.title || 'Photo client');
