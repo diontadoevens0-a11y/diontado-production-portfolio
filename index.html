@@ -942,9 +942,29 @@
       .masonry-grid { columns: 3; }
     }
 
+    @keyframes masonryItemFadeIn {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 18px, 0) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
     .masonry-item {
       break-inside: avoid;
       margin-bottom: 20px;
+    }
+
+    .masonry-item.is-anim-pending {
+      opacity: 0;
+      transform: translate3d(0, 18px, 0) scale(0.985);
+    }
+
+    .masonry-item.is-fade-in {
+      animation: masonryItemFadeIn 0.65s var(--ease-out) both;
     }
 
     .masonry-card {
@@ -1711,6 +1731,9 @@
       html { scroll-behavior: auto; }
       .view-panel.is-active,
       .hero-slide,
+      .masonry-item,
+      .masonry-item.is-anim-pending,
+      .masonry-item.is-fade-in,
       .masonry-card,
       .masonry-card img,
       .masonry-expand-badge,
@@ -1718,6 +1741,12 @@
       .floating-whatsapp {
         animation: none !important;
         transition: none !important;
+      }
+      .masonry-item,
+      .masonry-item.is-anim-pending,
+      .masonry-item.is-fade-in {
+        opacity: 1 !important;
+        transform: none !important;
       }
       .masonry-card:hover { transform: none !important; }
       .masonry-card:hover img { transform: none !important; }
@@ -2788,7 +2817,8 @@
         if (!file) return '';
         if (/^(https?:\/\/|data:|blob:|\/)/i.test(file)) return file;
         var clean = String(file).replace(/^\.?\//, '').replace(/^images\//i, '');
-        return MEDIA_BASE + '/' + clean.split('/').map(function (seg) {
+        var base = String(MEDIA_BASE || './images/').replace(/\/+$/, '');
+        return base + '/' + clean.split('/').map(function (seg) {
           try { seg = decodeURIComponent(seg); } catch (e) {}
           return encodeURIComponent(seg);
         }).join('/');
@@ -2826,12 +2856,13 @@
             imgEl.dataset.originalSrc = currentSrc;
           }
           if (imgEl.dataset.rawFallbackTried !== '1') {
-            var match = currentSrc.match(/(?:^|^\.\/)images\/(.+)$/i);
+            var match = currentSrc.match(/(?:^|^\.\/)images\/+(.+)$/i);
             if (match && match[1]) {
               imgEl.dataset.rawFallbackTried = '1';
               imgEl.setAttribute(
                 'src',
-                'https://raw.githubusercontent.com/diontadoevens0-a11y/diontado-production-portfolio/main/images/' + match[1]
+                'https://raw.githubusercontent.com/diontadoevens0-a11y/diontado-production-portfolio/main/images/' +
+                  match[1].replace(/^\/+/, '')
               );
               return;
             }
@@ -2967,6 +2998,10 @@
           var panel = document.getElementById(r);
           if (panel) panel.classList.toggle('is-active', r === clean);
         });
+
+        if (clean === 'portfolio' && typeof renderPortfolioMasonry === 'function') {
+          renderPortfolioMasonry();
+        }
 
         document.querySelectorAll('.js-route-link').forEach(function (link) {
           var linkRoute = link.getAttribute('data-route');
@@ -3315,10 +3350,30 @@
           portfolioCatCount.textContent = '';
         }
 
+        if (window.__dpMasonryObserver) {
+          window.__dpMasonryObserver.disconnect();
+        }
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var canObserve = !reduceMotion && typeof window.IntersectionObserver === 'function';
+        if (canObserve) {
+          window.__dpMasonryObserver = new window.IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (!entry.isIntersecting) return;
+              var el = entry.target;
+              el.classList.remove('is-anim-pending');
+              el.classList.add('is-fade-in');
+              window.__dpMasonryObserver.unobserve(el);
+            });
+          }, { threshold: 0.02, rootMargin: '0px 0px 40px 0px' });
+        }
+
         portfolioMasonryGrid.innerHTML = '';
         filtered.forEach(function (photo, idx) {
           var item = document.createElement('div');
-          item.className = 'masonry-item';
+          item.className = canObserve ? 'masonry-item is-anim-pending' : 'masonry-item';
+          if (canObserve) {
+            item.style.animationDelay = Math.min((idx % 6) * 55, 275) + 'ms';
+          }
 
           var card = document.createElement('button');
           card.type = 'button';
@@ -3355,6 +3410,9 @@
 
           item.appendChild(card);
           portfolioMasonryGrid.appendChild(item);
+          if (canObserve && window.__dpMasonryObserver) {
+            window.__dpMasonryObserver.observe(item);
+          }
         });
       }
 
